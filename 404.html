@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Lalitaditya Charapanjeri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="404">
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">lalit<span>.</span>aditya</a>
+      <button class="nav-toggle" aria-label="Menu">≡</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="projects.html" data-page="projects">Projects</a></li>
+        <li><a href="about.html" data-page="about">About</a></li>
+        <li><a href="contact.html" data-page="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero container">
+    <p class="hero-kicker"># 404</p>
+    <div class="terminal" style="max-width: 640px;">
+      <div class="terminal-bar"><span></span><span></span><span></span><em>traceback.py</em></div>
+      <pre class="terminal-body"><span class="t-in">>>> site.get_page(url)</span>
+<span class="t-out">Traceback (most recent call last):
+  File "portfolio.py", line 404, in get_page</span>
+<span class="t-accent">KeyError: 'this page does not exist'</span>
+<span class="t-in">>>> </span><span class="t-cursor"></span></pre>
+    </div>
+    <div class="hero-actions" style="margin-top: 36px;">
+      <a href="index.html" class="btn btn-primary">Back home</a>
+      <a href="projects.html" class="btn btn-ghost">See projects</a>
+    </div>
+  </header>
+
+  <footer class="footer container">
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Lalitaditya Charapanjeri · <span class="kbd-hint"><b>h</b><b>p</b><b>a</b><b>c</b> to navigate</span></p>
+      <div class="footer-links">
+        <a href="https://github.com/lalitaditya16" target="_blank" rel="noopener">github</a>
+        <a href="https://www.linkedin.com/in/lalitaditya-charapanjeri-4b37031b8" target="_blank" rel="noopener">linkedin</a>
+        <a href="mailto:lalitadityareddyc@gmail.com">email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
