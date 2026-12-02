@@ -78,6 +78,15 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
+    when: "Jul 2026 – Present",
+    role: "AI Engineer | QA & Product Modernization",
+    org: "OfficeClip · Atlanta, GA",
+    points: [
+      "Built a help assistant prototype that retrieves OfficeClip documentation and cites the sources behind its answers",
+      "Tested retrieval quality with paraphrased questions and compared response quality and latency across local and API-hosted models",
+    ],
+  },
+  {
     when: "Aug 2023 – May 2024",
     role: "Data Analyst",
     org: "IntelliThink · Remote, Bangalore",
@@ -100,10 +109,10 @@ const EXPERIENCE = [
 
 const EDUCATION = [
   {
-    when: "2024 – Present",
+    when: "2024 – May 2026",
     role: "M.S. Data Science",
     org: "University of Maryland, College Park",
-    points: ["GPA 3.87"],
+    points: ["GPA 3.88"],
   },
   {
     when: "2020 – 2024",

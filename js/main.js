@@ -130,8 +130,8 @@ if (term) {
   const LINES = [
     { text: ">>> import lalit", cls: "t-in" },
     { text: ">>> lalit.describe()", cls: "t-in" },
-    { text: "role      Data Scientist / AI-ML Engineer", cls: "t-out" },
-    { text: "school    UMD · M.S. Data Science · 3.87", cls: "t-out" },
+    { text: "role      AI Engineer at OfficeClip", cls: "t-out" },
+    { text: "school    UMD · M.S. Data Science · 3.88", cls: "t-out" },
     { text: "focus     GenAI · ML · dashboards · pipelines", cls: "t-out" },
     { text: "shipped   4 AI products, end to end", cls: "t-out" },
     { text: "status    open to work", cls: "t-out t-accent" },
